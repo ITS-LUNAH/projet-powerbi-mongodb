@@ -1,0 +1,21 @@
+# Fichiers contenant des secrets
+*.env
+.env
+secrets/
+config_local.py
+
+# Fichiers Power BI : le script y est intégré avec le mot de passe
+*.pbix
+*.pbit
+
+# Fichiers LaTeX temporaires
+*.aux
+*.log
+*.toc
+*.lof
+*.out
+*.synctex.gz
+
+# Python
+__pycache__/
+*.pyc
